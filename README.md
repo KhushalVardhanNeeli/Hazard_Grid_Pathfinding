@@ -1,6 +1,6 @@
-# Finding a path through a hazardous grid
+# Hazard Grid Pathfinding
 
-An agent has four lives and a map showing water, volcanoes, and walls. A short route through a hazard can cost a life, while a detour costs time. The agent searches for a route that minimizes the sum of turns and time divided by remaining lives.
+An agent has four lives and a map showing water, volcanoes, and walls. A short route through a hazard can cost a life, while a detour costs time. The Python solver ranks routes by dividing total time plus turns by the number of lives left.
 
 ## Watch a run
 
@@ -18,4 +18,4 @@ python main.py
 
 ## Credits
 
-This fork preserves the CS F407 team exercise by Anurag Padhy, Khushal Vardhan Neeli, and Harshit Verma. [Upstream project](https://github.com/anuragPadhy205/CSF407_2025_2023A3PS0301H)
+This is a fork of a team project by Anurag Padhy, Khushal Vardhan Neeli, and Harshit Verma. [Upstream project](https://github.com/anuragPadhy205/CSF407_2025_2023A3PS0301H)
